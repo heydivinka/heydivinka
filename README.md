@@ -18,7 +18,7 @@
   </picture>
 </p>
 
-<h3 align="center">Spotify username: ︵ ‿ ︵</h3>
+<h3 align="center">Spotify: ︵ ‿ ︵</h3>
 
 <div align="center">
   <a href="https://open.spotify.com/user/31nwcbkkxy3r6y5qka637ik5pxfu">
