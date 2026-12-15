@@ -1,4 +1,12 @@
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3200&pause=1200&color=FFFFFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Divinka.;Building+for+the+web%2C+one+commit+at+a+time.;Exploring+code%2C+design%2C+and+things+that+work." />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3200&pause=1200&color=1F2328&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Divinka.;Building+for+the+web%2C+one+commit+at+a+time.;Exploring+code%2C+design%2C+and+things+that+work." />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3200&pause=1200&color=1F2328&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Divinka.;Building+for+the+web%2C+one+commit+at+a+time.;Exploring+code%2C+design%2C+and+things+that+work." alt="Typing animation" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://githubcard.com/heydivinka.svg?d=EoJAe7_brnlI" alt="heydivinka's GitHubCard" width="100%" />
 </p>
 
